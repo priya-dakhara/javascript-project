@@ -1,0 +1,9 @@
+.heding{
+    background-color: rgb(17, 60, 82);
+    color: antiquewhite;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+}
